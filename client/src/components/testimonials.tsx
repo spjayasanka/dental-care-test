@@ -4,27 +4,27 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    name: "Shweta Mehta",
-    location: "Mumbai",
-    initials: "SM",
+    name: "Lakshan Mihindukulasooriya",
+    location: "Patient",
+    initials: "LM",
     rating: 5,
-    review: "Dr. Pradeep and his team provided excellent care during my dental implant procedure. The entire process was comfortable and the results exceeded my expectations. Highly recommended!"
+    review: "I recently visited Dental Care by Dr. Pradeep for my dental treatment, and I couldn't be more pleased with the service I received. Dr. Pradeep is truly a remarkable professional—his expertise, attention to detail, and calm, reassuring demeanor made the entire experience comfortable and stress-free."
   },
   {
     id: 2,
-    name: "Rajesh Kumar",
-    location: "Delhi",
-    initials: "RK",
+    name: "Sankalpani Wijayarathne",
+    location: "Patient",
+    initials: "SW",
     rating: 5,
-    review: "Amazing experience! The clinic is very clean and modern. Dr. Pradeep explained everything clearly and made me feel comfortable throughout my treatment. Best dentist in the area!"
+    review: "Dr. Pradeep was professional, gentle, and took the time to explain everything clearly. What really stood out was the aftercare — they followed up with me to ensure I was healing well and answered all my questions. It's clear they genuinely care about their patients."
   },
   {
     id: 3,
-    name: "Anita Patel",
-    location: "Pune",
-    initials: "AP",
+    name: "Lakshani Rajapaksha",
+    location: "Patient",
+    initials: "LR",
     rating: 5,
-    review: "Professional service and caring staff. My daughter was nervous about her first dental visit, but Dr. Pradeep was so gentle and patient. We'll definitely be coming back!"
+    review: "I highly recommend Dr. Pradeep. From the moment I walked into the office, I was greeted with warmth and professionalism. Dr. Pradeep took the time to thoroughly explain my treatment options and made sure I was comfortable throughout the entire process."
   }
 ];
 
