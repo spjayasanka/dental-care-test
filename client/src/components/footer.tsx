@@ -49,7 +49,7 @@ export default function Footer() {
                 <span className="text-white text-xl">🦷</span>
               </div>
               <div>
-                <h3 className="text-xl font-bold">Dr. Pradeep's Dental Care</h3>
+                <h3 className="text-xl font-bold">Dental Care by Dr. Pradeep</h3>
                 <p className="text-slate-300">Your Smile, Our Priority</p>
               </div>
             </div>
@@ -105,7 +105,7 @@ export default function Footer() {
         
         <div className="border-t border-slate-700 mt-12 pt-8 text-center">
           <p className="text-slate-400">
-            © 2024 Dr. Pradeep's Dental Care. All rights reserved. | 
+            © 2024 Dental Care by Dr. Pradeep. All rights reserved. | 
             <button className="hover:text-white transition-colors ml-1">Privacy Policy</button> | 
             <button className="hover:text-white transition-colors ml-1">Terms of Service</button>
           </p>

@@ -45,7 +45,7 @@ export default function Navigation() {
               <span className="text-white text-xl">🦷</span>
             </div>
             <div>
-              <h1 className="text-xl font-bold text-slate-800">Dr. Pradeep's Dental Care</h1>
+              <h1 className="text-xl font-bold text-slate-800">Dental Care by Dr. Pradeep</h1>
               <p className="text-sm text-slate-600">Your Smile, Our Priority</p>
             </div>
           </div>
