@@ -95,7 +95,11 @@ This is a full-stack dental clinic website application built with modern web tec
 - **Type Checking**: `npm run check` validates TypeScript across the entire codebase
 
 ## Changelog
-- June 28, 2025. Initial setup
+- June 28, 2025: Initial setup with complete dental website
+- June 29, 2025: Updated website name to "Dental Care by Dr. Pradeep"
+- June 29, 2025: Added authentic Google reviews from patient testimonials
+- June 29, 2025: Implemented responsive Google Maps integration with "Our Location" section
+- June 29, 2025: Added logo support structure for brand identity
 
 ## User Preferences
 

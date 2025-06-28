@@ -41,8 +41,21 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-medical-blue rounded-full flex items-center justify-center">
-              <span className="text-white text-xl">🦷</span>
+            <div className="w-12 h-12 flex items-center justify-center">
+              <img 
+                src="/logo.png" 
+                alt="Dental Care by Dr. Pradeep Logo" 
+                className="w-12 h-12 object-contain"
+                onError={(e) => {
+                  // Fallback to emoji if logo fails to load
+                  const target = e.target as HTMLImageElement;
+                  target.style.display = 'none';
+                  const fallback = target.parentElement;
+                  if (fallback) {
+                    fallback.innerHTML = '<div class="w-12 h-12 bg-medical-blue rounded-full flex items-center justify-center"><span class="text-white text-xl">🦷</span></div>';
+                  }
+                }}
+              />
             </div>
             <div>
               <h1 className="text-xl font-bold text-slate-800">Dental Care by Dr. Pradeep</h1>
