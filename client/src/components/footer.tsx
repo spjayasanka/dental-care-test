@@ -12,15 +12,11 @@ const quickLinks = [
 const contactInfo = [
   {
     icon: Phone,
-    text: "+91 98765 43210"
-  },
-  {
-    icon: Mail,
-    text: "info@drpradeepdentalcare.com"
+    text: "076 71 41 696"
   },
   {
     icon: MapPin,
-    text: "123 Medical Plaza\nMumbai, Maharashtra 400001"
+    text: "97A, Kandy Road, Matale\n(In front of District General Hospital, Matale)"
   }
 ];
 

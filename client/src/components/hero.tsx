@@ -50,7 +50,7 @@ export default function Hero() {
             
             <div className="flex items-center space-x-8 pt-4">
               <div className="text-center">
-                <p className="text-2xl font-bold text-medical-blue">15+</p>
+                <p className="text-2xl font-bold text-medical-blue">10+</p>
                 <p className="text-sm text-slate-600">Years Experience</p>
               </div>
               <div className="text-center">

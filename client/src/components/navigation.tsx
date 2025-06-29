@@ -79,7 +79,7 @@ export default function Navigation() {
           <div className="hidden md:flex items-center space-x-4">
             <div className="text-right">
               <p className="text-sm text-slate-600">Call Now</p>
-              <p className="font-semibold text-medical-blue">+91 98765 43210</p>
+              <p className="font-semibold text-medical-blue">076 71 41 696</p>
             </div>
             <Button onClick={scrollToContact} className="bg-medical-blue text-white hover:bg-blue-700">
               <Calendar className="w-4 h-4 mr-2" />
@@ -108,7 +108,7 @@ export default function Navigation() {
                 <div className="pt-4 border-t">
                   <div className="text-center mb-4">
                     <p className="text-sm text-slate-600">Call Now</p>
-                    <p className="font-semibold text-medical-blue">+91 98765 43210</p>
+                    <p className="font-semibold text-medical-blue">076 71 41 696</p>
                   </div>
                   <Button onClick={scrollToContact} className="w-full bg-medical-blue text-white hover:bg-blue-700">
                     <Calendar className="w-4 h-4 mr-2" />

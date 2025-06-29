@@ -13,19 +13,19 @@ import {
 const qualifications = [
   {
     icon: GraduationCap,
-    text: "BDS from Prestigious Dental College"
+    text: "BDS (Hons) from University of Peradeniya"
   },
   {
     icon: IdCard,
-    text: "MDS in Oral & Maxillofacial Surgery"
+    text: "SLMC Registration No: 2861"
   },
   {
     icon: Award,
-    text: "Advanced Implantology Certification"
+    text: "10+ Years Clinical Experience"
   },
   {
     icon: Users,
-    text: "Member of Indian Dental Association"
+    text: "Specialized in Comprehensive Dental Care"
   }
 ];
 
@@ -60,10 +60,10 @@ export default function About() {
           <div className="space-y-8">
             <div>
               <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mb-6">
-                Meet Dr. Pradeep
+                Meet Dr. Pradeep Gunawardhana
               </h2>
               <p className="text-lg text-slate-600 leading-relaxed mb-6">
-                With over 15 years of experience in comprehensive dental care, Dr. Pradeep is committed to providing exceptional treatment using the latest advances in dentistry. His gentle approach and attention to detail ensure every patient receives personalized, comfortable care.
+                With over 10 years of experience in comprehensive dental care, Dr. Pradeep is committed to providing exceptional treatment using the latest advances in dentistry. His gentle approach and attention to detail ensure every patient receives personalized, comfortable care.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed">
                 Dr. Pradeep believes in preventive care and patient education, working closely with each individual to achieve optimal oral health and beautiful smiles that last a lifetime.

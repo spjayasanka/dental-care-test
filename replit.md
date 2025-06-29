@@ -100,6 +100,10 @@ This is a full-stack dental clinic website application built with modern web tec
 - June 29, 2025: Added authentic Google reviews from patient testimonials
 - June 29, 2025: Implemented responsive Google Maps integration with "Our Location" section
 - June 29, 2025: Added logo support structure for brand identity
+- June 29, 2025: Updated all contact details with authentic clinic information
+- June 29, 2025: Added Dr. Pradeep Gunawardhana's real credentials and registration details
+- June 29, 2025: Updated clinic address to Matale location and working hours
+- June 29, 2025: Removed doctor image and corrected experience to 10+ years
 
 ## User Preferences
 

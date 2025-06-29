@@ -12,26 +12,20 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Address",
-    content: "123 Medical Plaza, Near City Hospital\nMumbai, Maharashtra 400001",
+    content: "97A, Kandy Road, Matale\n(In front of District General Hospital, Matale)",
     color: "bg-medical-blue"
   },
   {
     icon: Phone,
-    title: "Phone",
-    content: "+91 98765 43210\n+91 22 1234 5678",
+    title: "Contact",
+    content: "Call / WhatsApp: 076 71 41 696",
     color: "bg-medical-teal"
-  },
-  {
-    icon: Mail,
-    title: "Email",
-    content: "info@drpradeepdentalcare.com\nappointments@drpradeepdentalcare.com",
-    color: "bg-medical-blue"
   },
   {
     icon: Clock,
     title: "Working Hours",
-    content: "Monday - Friday: 9:00 AM - 7:00 PM\nSaturday: 9:00 AM - 5:00 PM\nSunday: Closed",
-    color: "bg-medical-teal"
+    content: "Monday - Friday: 4:00 PM - 8:00 PM\nSaturday: 1:00 PM - 8:00 PM\nSunday: 8:00 AM - 1:00 PM",
+    color: "bg-medical-blue"
   }
 ];
 
