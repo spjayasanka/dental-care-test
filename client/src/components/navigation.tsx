@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Phone, Calendar } from "lucide-react";
+import logoPath from "@assets/IMG-20250628-WA0000_1752293463690.png";
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -43,7 +44,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="w-12 h-12 flex items-center justify-center">
               <img 
-                src="/logo.png" 
+                src={logoPath} 
                 alt="Dental Care by Dr. Pradeep Logo" 
                 className="w-12 h-12 object-contain"
                 onError={(e) => {

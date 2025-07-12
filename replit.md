@@ -106,6 +106,7 @@ This is a full-stack dental clinic website application built with modern web tec
 - June 29, 2025: Removed doctor image and corrected experience to 10+ years
 - January 12, 2025: Integrated WhatsApp notifications for appointment bookings
 - January 12, 2025: Added authentic Google Maps embed showing exact clinic location
+- January 12, 2025: Integrated authentic brand logo (red heart-shaped dental logo) in navigation and footer
 
 ## User Preferences
 
