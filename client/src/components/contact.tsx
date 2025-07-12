@@ -105,7 +105,7 @@ export default function Contact() {
                 <CardContent className="p-0">
                   <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
                     <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.2988623456!2d90.36573!3d23.8358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c14c8682a473%3A0x9014db9dc4b85848!2sDental%20Care%20by%20Dr.%20Pradeep!5e0!3m2!1sen!2sbd!4v1698765432123!5m2!1sen!2sbd"
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0165936452854!2d80.6233922116536!3d7.463415192517054!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae345e8a39ba8a5%3A0x67d6e540697462ff!2sDental%20Care%20by%20Dr%20Pradeep!5e0!3m2!1sen!2slk!4v1752219737874!5m2!1sen!2slk"
                       className="absolute top-0 left-0 w-full h-full"
                       style={{ border: 0 }}
                       allowFullScreen
