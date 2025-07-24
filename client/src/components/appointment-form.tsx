@@ -56,10 +56,36 @@ export default function AppointmentForm() {
     },
     onSuccess: async (response) => {
       const result = await response.json();
-      toast({
-        title: "Appointment Requested",
-        description: result.message,
-      });
+      
+      // Handle WhatsApp notification
+      if (result.notification && result.notification.success) {
+        toast({
+          title: "Appointment Requested",
+          description: result.message + " WhatsApp notification ready!",
+          action: result.notification.whatsappUrl ? (
+            <Button 
+              variant="outline" 
+              size="sm"
+              onClick={() => window.open(result.notification.whatsappUrl, '_blank')}
+            >
+              Open WhatsApp
+            </Button>
+          ) : undefined,
+        });
+        
+        // Optional: Auto-open WhatsApp in new tab after 2 seconds
+        if (result.notification.autoRedirect && result.notification.whatsappUrl) {
+          setTimeout(() => {
+            window.open(result.notification.whatsappUrl, '_blank');
+          }, 2000);
+        }
+      } else {
+        toast({
+          title: "Appointment Requested",
+          description: result.message,
+        });
+      }
+      
       form.reset();
       queryClient.invalidateQueries({ queryKey: ["/api/appointments"] });
     },
@@ -212,7 +238,7 @@ export default function AppointmentForm() {
               render={({ field }) => (
                 <FormItem>
                   <FormLabel className="text-slate-700 font-medium">Service Required</FormLabel>
-                  <Select onValueChange={field.onChange} defaultValue={field.value}>
+                  <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                     <FormControl>
                       <SelectTrigger className="border-slate-300 focus:ring-2 focus:ring-medical-blue focus:border-transparent">
                         <SelectValue placeholder="Select a service" />
@@ -242,6 +268,7 @@ export default function AppointmentForm() {
                       placeholder="Any specific concerns or questions?" 
                       rows={4}
                       {...field}
+                      value={field.value || ""}
                       className="border-slate-300 focus:ring-2 focus:ring-medical-blue focus:border-transparent resize-none"
                     />
                   </FormControl>

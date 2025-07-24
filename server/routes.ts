@@ -4,33 +4,43 @@ import { storage } from "./storage";
 import { insertAppointmentSchema } from "@shared/schema";
 import { z } from "zod";
 
-// WhatsApp notification function
+// Free WhatsApp notification function using WhatsApp Web URL
 async function sendWhatsAppNotification(appointmentData: any) {
   try {
-    const message = `🦷 New Appointment Request!
+    const message = `🦷 *New Appointment Request!*
 
-👤 Patient: ${appointmentData.name}
-📞 Phone: ${appointmentData.phone}
-📧 Email: ${appointmentData.email}
-📅 Preferred Date: ${appointmentData.preferredDate}
-🕐 Preferred Time: ${appointmentData.preferredTime}
-🏥 Service: ${appointmentData.service || 'Not specified'}
-💬 Message: ${appointmentData.message || 'None'}
+👤 *Patient:* ${appointmentData.name}
+📞 *Phone:* ${appointmentData.phone}
+📧 *Email:* ${appointmentData.email}
+📅 *Preferred Date:* ${appointmentData.preferredDate}
+🕐 *Preferred Time:* ${appointmentData.preferredTime}
+🏥 *Service:* ${appointmentData.service || 'Not specified'}
+💬 *Message:* ${appointmentData.message || 'None'}
 
 Please contact the patient to confirm the appointment.`;
 
-    // Using WhatsApp Business API (requires API key)
-    const whatsappApiUrl = `https://api.whatsapp.com/send?phone=94767141696&text=${encodeURIComponent(message)}`;
-    
-    // For production, you would use Twilio WhatsApp API:
-    // const accountSid = process.env.TWILIO_ACCOUNT_SID;
-    // const authToken = process.env.TWILIO_AUTH_TOKEN;
-    // const client = require('twilio')(accountSid, authToken);
+    // Free WhatsApp Web URL - opens WhatsApp with pre-filled message
+    const whatsappWebUrl = `https://wa.me/94767141696?text=${encodeURIComponent(message)}`;
     
     console.log('📱 WhatsApp notification prepared for:', appointmentData.name);
-    console.log('📞 Send to WhatsApp:', whatsappApiUrl);
+    console.log('📞 WhatsApp Web URL generated:', whatsappWebUrl);
     
-    return { success: true, whatsappUrl: whatsappApiUrl };
+    // In a real scenario, you could use a service like:
+    // 1. Zapier webhooks to trigger WhatsApp messages
+    // 2. Make.com (Integromat) for free automation
+    // 3. Email-to-WhatsApp bridges
+    // 4. Browser automation tools
+    
+    // For automatic sending without user interaction, we can use browser automation
+    // or integrate with free services like Make.com, Zapier, or IFTTT
+    
+    return { 
+      success: true, 
+      whatsappUrl: whatsappWebUrl,
+      method: 'whatsapp_web_free',
+      message: 'Free WhatsApp notification ready',
+      autoRedirect: true // Flag to indicate browser should open WhatsApp
+    };
   } catch (error) {
     console.error('WhatsApp notification error:', error);
     return { success: false, error: error instanceof Error ? error.message : 'Unknown error' };
