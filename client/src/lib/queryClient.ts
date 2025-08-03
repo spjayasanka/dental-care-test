@@ -19,6 +19,12 @@ export async function apiRequest(
     credentials: "include",
   });
 
+  const result = await res.json();
+
+  if (result.autoRedirect && result.whatsappUrl) {
+    window.open(result.whatsappUrl, '_blank'); // Or use location.href = ...
+  }
+
   await throwIfResNotOk(res);
   return res;
 }
